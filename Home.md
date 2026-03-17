@@ -1,11 +1,11 @@
 # INFO+
 
-##Colaboradores
+## Colaboradores
 
 
--- **Ana Júlia**
--- **Filipe Serdeira**
--- **Matheus Marques**
+- **Ana Júlia**
+- **Filipe Serdeira**
+- **Matheus Marques**
 
 ## Documentação
 
