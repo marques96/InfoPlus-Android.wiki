@@ -1,5 +1,12 @@
 # INFO+
 
+##Colaboradores
+
+
+-- **Ana Júlia**
+-- **Filipe Serdeira**
+-- **Matheus Marques**
+
 ## Documentação
 
 - [Visão geral do sistema](Visao-Geral-do-Sistema)
