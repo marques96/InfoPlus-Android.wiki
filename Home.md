@@ -49,8 +49,7 @@ O sistema utiliza:
 - MVVM
 - Repository Pattern
 - Hilt
-- Firebase Firestore
-- Firebase Storage
+- postgreSQL
 - Offline-first
 
 ## Documentação
