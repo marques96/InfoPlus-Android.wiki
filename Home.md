@@ -6,6 +6,14 @@ O INFO+ é um aplicativo Android desenvolvido em Kotlin utilizando Jetpack Compo
 
 A plataforma tem como objetivo facilitar o registro de ocorrências, gerar dados estruturados para políticas públicas e ampliar o acesso a recursos institucionais.
 
+## Sobre 
+
+### O que é?
+
+### Por que?
+
+### Como Funciona
+
 ## Principais funcionalidades
 
 - Registro de ocorrências
