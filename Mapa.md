@@ -3,8 +3,7 @@
 ## Tipos de itens
 
 - RiskZone
-- SafeZone
-- FriendlyPlace
+- FriendlyZone
 - Opportunity
 - SupportPoint
 
